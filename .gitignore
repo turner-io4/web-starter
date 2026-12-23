@@ -1,0 +1,10 @@
+# local ignores - turner-io4
+tmp/
+build/
+.env.*.local
+*.bak
+*.swp
+*.log
+node_modules/
+dist/
+.DS_Store
